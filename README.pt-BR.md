@@ -14,7 +14,9 @@ Usos mistos e ruas conectadas podem encurtar viagens diárias.
 
 ## Capturas e demonstração
 
-<!-- real-demo -->
+![Screenshot](assets/screen.png)
+
+![Demo](assets/demo.gif)
 
 Capturas reais são geradas pelo [workflow de testes](https://github.com/allyxzs/ara2316/actions).
 
